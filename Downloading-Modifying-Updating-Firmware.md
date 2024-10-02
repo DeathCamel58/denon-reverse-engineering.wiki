@@ -56,3 +56,4 @@ Currently working on my own firmware modification utility that will allow easy p
 
 ## Additional References
 * [Unbricking inMusic Products](https://github.com/RedHate/Unbricking-inMusic-Products) - Useful information to unbrick devices using fastboot. May want to do some more research to find the other unit's button combinations.
+* Additional fastboot button combinations can be found on the [Akai MPC Forums](https://www.mpc-forums.com/viewtopic.php?t=213466)
