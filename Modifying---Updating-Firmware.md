@@ -1,4 +1,5 @@
 ## Getting all firmwares
+Download the [Engine OS Downloads](https://enginedj.com/downloads) page. (Click on the `Engine OS` tab, then `CTRL` + `S` the page)
 [`wget2`](https://github.com/rockdaboot/wget2) can pull down all the firmwares and such in a threaded way: `wget2 --report-speed bytes --progress bar -m -D enginedj.com,enginedj.inmusiccdn.com,cdn.inmusicbrands.com https://enginedj.com/`
 
 ## Modifying firmware
